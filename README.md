@@ -42,4 +42,3 @@ Proyecto en desarrollo basado en **Retrieval-Augmented Generation (RAG)** con Py
 - [LinkedIn](https://www.linkedin.com/in/alejandro-lopez-suarez/)
 - [Todos mis repositorios](https://github.com/AlejandroLopez100?tab=repositories)
 
-<sub>Este README es la portada del perfil de GitHub. Mi portfolio web está publicado mediante GitHub Pages.</sub>
