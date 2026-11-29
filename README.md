@@ -28,7 +28,7 @@ Dentro del trabajo en equipo, mis contribuciones incluyeron:
 | [`eda/`](eda/) | Notebooks de exploración y tratamiento de datos utilizados en el proyecto. |
 | [`sql/`](sql/) | Creación del esquema relacional y consultas de KPIs de la entrega en equipo. |
 | [`machine-learning/`](machine-learning/) | Preparación de datos, división entrenamiento/prueba, mis notebooks de **Random Forest** y **GRU**, y una comparativa del trabajo conjunto. |
-| [`dashboard/`](dashboard/) | Documentación del dashboard elaborado en Power BI; capturas pendientes de incorporar. |
+| [`dashboard/`](dashboard/) | Galería con las **5 páginas** del informe de Power BI y el PDF exportado. |
 | [`assets/`](assets/) | Esquema del modelo de datos. |
 
 ## Modelo relacional y KPIs
@@ -54,7 +54,13 @@ Más detalles en [`machine-learning/README.md`](machine-learning/README.md).
 
 ## Dashboard de Power BI
 
-El dashboard fue desarrollado en equipo. El archivo `.pbix` no está incluido en esta versión inicial y todavía faltan capturas para mostrar visualmente los resultados. Consulta [`dashboard/`](dashboard/).
+El informe de **Pontify**, desarrollado en equipo, presenta KPIs de reproducción, catálogo, discográficas, consumo, artistas y comunidad musical. Incluye cinco páginas con filtros y distintas visualizaciones; las capturas son una **exportación estática** de Power BI, no un dashboard interactivo.
+
+![Resumen Ejecutivo del dashboard Power BI de Pontify](dashboard/images/01_resumen_ejecutivo.png)
+
+**[Ver las cinco páginas con su explicación](dashboard/README.md)** · **[Abrir el informe completo en PDF](dashboard/Proyecto_Genero_Musical.pdf)**
+
+El archivo `.pbix` no está incluido en el repositorio; las imágenes y el PDF proceden de la exportación del informe original.
 
 ## Datos y reproducibilidad
 
@@ -66,4 +72,4 @@ Proyecto desarrollado por **Alejandro López, Ana Pilar Uceda, Gema Valenzuela y
 
 ## Estado
 
-**Versión en revisión para portfolio.** Próximos pasos: incorporar imágenes del dashboard, revisar los notebooks conservados, ajustar la documentación a los archivos publicados y comprobar permisos antes de hacer público el repositorio.
+**Versión en revisión para portfolio.** Las cinco páginas del dashboard ya están documentadas. Queda revisar los notebooks conservados, comprobar que la documentación coincide con los archivos publicados y confirmar los permisos antes de hacer público el repositorio.
