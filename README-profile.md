@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="png/portada-github.png" alt="Portada Alejandro López" width="100%">
+</p>
 
 <p align="center">
   <a href="https://alejandrolopez100.github.io/Portfolio/"><strong>🌐 Visita mi portfolio web</strong></a>
