@@ -68,8 +68,7 @@ Los archivos CSV/JSON originales **no están publicados**. Los notebooks incluye
 
 ## Equipo y autoría
 
-Este proyecto académico fue **desarrollado en equipo**. Este repositorio reúne una selección de mis aportaciones y materiales de elaboración conjunta, identificados como tales. La publicación de los entregables compartidos debe contar con la autorización correspondiente y respetar las condiciones de la formación.
-
+Este proyecto académico fue **desarrollado en equipo**. Este repositorio reúne una selección de mis aportaciones y materiales de elaboración conjunta, identificados como tales.
 ## Estado
 
 **Versión en revisión para portfolio.** Las cinco páginas del dashboard ya están documentadas. Queda revisar los notebooks conservados, comprobar que la documentación coincide con los archivos publicados y confirmar los permisos antes de hacer público el repositorio.
