@@ -28,13 +28,29 @@ Combino una trayectoria previa en el sector de automoción con el desarrollo de 
 
 ## Proyectos destacados
 
-### 📊 Júpiter — Data Analytics & Data Science
+### 📊 [Proyecto Júpiter — Data Analytics & Data Science](./jupiter-project/)
 
-Proyecto final de máster orientado al análisis, la visualización y el modelado de datos. Actualmente estoy preparando la documentación y el material publicable de este proyecto. El código se mantiene **privado** hasta completar esa revisión.
+Proyecto final del Máster en Data Analytics & Data Science, orientado al análisis y tratamiento de datos, visualización de información y aplicación de técnicas de Machine Learning.
 
-### 🤖 Aplicación de IA generativa basada en RAG
+**Tecnologías:** Python · pandas · NumPy · SQL · Jupyter · Machine Learning
 
-Proyecto en desarrollo basado en **Retrieval-Augmented Generation (RAG)** con Python y Streamlit, centrado en mejorar la recuperación de información, la generación de respuestas y la experiencia de uso. El código se compartirá cuando esté preparado para su publicación.
+🔗 **[Explorar el proyecto Júpiter](./jupiter-project/)**
+
+---
+
+### 🤖 Asistente documental con IA generativa (RAG)
+
+**🚧 Estado: En desarrollo**
+
+Desarrollo y optimización de una aplicación de inteligencia artificial generativa basada en *Retrieval-Augmented Generation (RAG)*, que permite realizar consultas sobre documentos mediante lenguaje natural y obtener respuestas fundamentadas en la información recuperada.
+
+**Tecnologías:** Python · Streamlit · LLMs · RAG
+
+**Objetivos de desarrollo:**
+- Mejorar los procesos de recuperación de información.
+- Optimizar la generación de respuestas.
+- Implementar mecanismos de evaluación.
+- Desarrollar una interfaz interactiva con Streamlit.
 
 ## Contacto
 
