@@ -1,6 +1,3 @@
-<p align="center">
-  <img src="assets/portada-github.png" alt="Alejandro López — Data Analytics, Business Intelligence e inteligencia artificial" width="100%">
-</p>
 
 <p align="center">
   <a href="https://alejandrolopez100.github.io/Portfolio/"><strong>🌐 Visita mi portfolio web</strong></a>
