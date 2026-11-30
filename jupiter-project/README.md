@@ -1,6 +1,6 @@
 # Proyecto Júpiter — Máster Data Analytics & Data Science
 
-Proyecto académico **colaborativo** realizado durante el Máster en Data Analytics & Data Science de Pontia (2026). El caso de estudio parte de **Pontify**, una plataforma musical ficticia, y aborda el proceso completo: preparación de datos, modelado SQL, definición de KPIs, visualización con Power BI y clasificación de géneros musicales mediante aprendizaje automático.
+Proyecto académico **colaborativo** realizado durante el Máster en Data Analytics & Data Science de Pontia (2026). El caso de estudio parte de **Pontify**, una plataforma musical ficticia, y aborda el proceso completo: preparación de datos, modelado SQL, definición de KPIs, visualización con Power BI y clasificación de géneros musicales mediante aprendizaje automático. 
 
 > **Sobre este repositorio:** documenta el proyecto completo y destaca mis aportaciones personales. No contiene todos los notebooks desarrollados por el equipo ni los conjuntos de datos originales.
 
