@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://alejandrolopez100.github.io/Portfolio/"><strong>🌐 Visita mi portfolio web</strong></a>
+  <a href="https://alejandrolopez100.github.io/AlejandroLopez100/"><strong>🌐 Visita mi portfolio web</strong></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/AlejandroLopez100?tab=repositories"><strong>📁 Repositorios</strong></a>
   &nbsp;·&nbsp;
