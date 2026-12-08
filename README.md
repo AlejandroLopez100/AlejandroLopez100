@@ -23,38 +23,37 @@ Combino una trayectoria previa en el sector de automoción con el desarrollo de 
 | **Análisis de datos** | Python, pandas, NumPy, SQL, Jupyter |
 | **Business Intelligence** | Power BI, DAX, Tableau |
 | **Machine Learning** | scikit-learn, evaluación y visualización de modelos |
-| **Inteligencia artificial generativa** | Python, RAG y Streamlit (proyectos en desarrollo) |
+| **Inteligencia artificial generativa** | RAG, LangChain, OpenAI API, GPT-4o, ChromaDB |
 | **Control de versiones** | Git, GitHub |
 
 ## Proyectos destacados
 
-### 📊 [Proyecto Júpiter — Data Analytics & Data Science](./jupiter-project/)
+### 📊 [Proyecto Júpiter — Data Analytics & Data Science](./01-Jupiter/)
 
 Proyecto final del Máster en Data Analytics & Data Science, orientado al análisis y tratamiento de datos, visualización de información y aplicación de técnicas de Machine Learning.
 
 **Tecnologías:** Python · pandas · NumPy · SQL · Jupyter · Machine Learning
 
-🔗 **[Explorar el proyecto Júpiter](./jupiter-project/)**
+🔗 **[Explorar el proyecto Júpiter](./01-Jupiter/)**
 
 ---
 
-### 🤖 Asistente documental con IA generativa (RAG)
+### 🤖 [RealRAG — Asistente documental con IA generativa](./02-RealRAG/)
 
-**🚧 Estado: En desarrollo**
+**Versión 1.0 — Funcional y publicada**
 
-Desarrollo y optimización de una aplicación de inteligencia artificial generativa basada en *Retrieval-Augmented Generation (RAG)*, que permite realizar consultas sobre documentos mediante lenguaje natural y obtener respuestas fundamentadas en la información recuperada.
+Aplicación de inteligencia artificial generativa basada en *Retrieval-Augmented Generation (RAG)* que permite realizar consultas en lenguaje natural sobre documentos PDF y obtener respuestas fundamentadas en la información recuperada.
 
-**Tecnologías:** Python · Streamlit · LLMs · RAG
+El sistema incorpora procesamiento de documentos, generación de embeddings, almacenamiento vectorial persistente, búsqueda semántica y generación de respuestas mediante GPT-4o con referencias a las fuentes documentales.
 
-**Objetivos de desarrollo:**
-- Mejorar los procesos de recuperación de información.
-- Optimizar la generación de respuestas.
-- Implementar mecanismos de evaluación.
-- Desarrollar una interfaz interactiva con Streamlit.
+**Tecnologías:** Python · LangChain · OpenAI API · GPT-4o · ChromaDB · RAG
+
+**Próxima evolución:** desarrollo de una interfaz web interactiva mediante Streamlit.
+
+🔗 **[Explorar el proyecto RealRAG](./02-RealRAG/)**
 
 ## Contacto
 
-- [Portfolio web](https://alejandrolopez100.github.io/Portfolio/)
+- [Portfolio web](https://alejandrolopez100.github.io/AlejandroLopez100/)
 - [LinkedIn](https://www.linkedin.com/in/alejandro-lopez-suarez/)
 - [Todos mis repositorios](https://github.com/AlejandroLopez100?tab=repositories)
-
