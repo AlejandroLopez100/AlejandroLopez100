@@ -12,7 +12,7 @@
 
 ## Sobre mí
 
-Soy **Alejandro López**, profesional en transición hacia **Data Analytics y Business Intelligence**, con formación de máster en **Data Analytics & Data Science** e interés especial en **Machine Learning e inteligencia artificial generativa**.
+Soy **Alejandro López**, profesional con formación de máster en **Data Analytics & Data Science** e interés especial en **inteligencia artificial generativa**.
 
 Combino una trayectoria previa en el sector de automoción con el desarrollo de proyectos de análisis de datos, visualización y programación. Mi objetivo es crear soluciones útiles que conviertan los datos en decisiones, y seguir creciendo en el desarrollo de aplicaciones de IA.
 
