@@ -40,7 +40,6 @@ Indicadores de discos y actividad de la comunidad: duración media y total de di
 
 ### Archivos y alcance
 
-- **Imágenes:** exportación de las cinco páginas del dashboard, en `images/`.
 - **PDF:** [`Proyecto_Genero_Musical.pdf`](Proyecto_Genero_Musical.pdf), cinco páginas en un solo documento.
-- **Archivo editable:** el `.pbix` original no está publicado en este repositorio.
+- **Archivo editable:** el `.pbix` original no está publicado en este repositorio. Github no permite su visualización.
 
