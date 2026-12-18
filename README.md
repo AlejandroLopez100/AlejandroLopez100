@@ -23,7 +23,7 @@ Combino una trayectoria previa en el sector de automoción con el desarrollo de 
 | **Análisis de datos** | Python, pandas, NumPy, SQL, Jupyter |
 | **Business Intelligence** | Power BI, DAX, Tableau |
 | **Machine Learning** | scikit-learn, evaluación y visualización de modelos |
-| **Inteligencia artificial generativa** | RAG, LangChain, OpenAI API, GPT-4o, ChromaDB |
+| **Inteligencia artificial generativa** | RAG, LangChain, OpenAI API, GPT-4o, ChromaDB, Streamlit |
 | **Control de versiones** | Git, GitHub |
 
 ## Proyectos destacados
@@ -40,17 +40,18 @@ Proyecto final del Máster en Data Analytics & Data Science, orientado al análi
 
 ### 🤖 [RealRAG — Asistente documental con IA generativa](./02-RealRAG/)
 
-**Versión 1.0 — Funcional y publicada**
+Aplicación de inteligencia artificial generativa basada en una
+arquitectura RAG (Retrieval-Augmented Generation), que permite
+consultar documentos PDF mediante lenguaje natural y obtener
+respuestas fundamentadas en la información recuperada.
 
-Aplicación de inteligencia artificial generativa basada en *Retrieval-Augmented Generation (RAG)* que permite realizar consultas en lenguaje natural sobre documentos PDF y obtener respuestas fundamentadas en la información recuperada.
+El proyecto integra búsqueda semántica, embeddings, bases de
+datos vectoriales y modelos de lenguaje, con una interfaz
+interactiva desarrollada mediante Streamlit.
 
-El sistema incorpora procesamiento de documentos, generación de embeddings, almacenamiento vectorial persistente, búsqueda semántica y generación de respuestas mediante GPT-4o con referencias a las fuentes documentales.
+**Tecnologías:** Python · LangChain · OpenAI · ChromaDB · Streamlit · RAG
 
-**Tecnologías:** Python · LangChain · OpenAI API · GPT-4o · ChromaDB · RAG
-
-**Próxima evolución:** desarrollo de una interfaz web interactiva mediante Streamlit.
-
-🔗 **[Explorar el proyecto RealRAG](./02-RealRAG/)**
+🔗 **[Explorar RealRAG](./02-RealRAG/)**
 
 ## Contacto
 
