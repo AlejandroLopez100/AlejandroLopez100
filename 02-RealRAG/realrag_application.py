@@ -5,6 +5,7 @@ from langchain_community.vectorstores import Chroma
 from langchain_classic.text_splitter import RecursiveCharacterTextSplitter
 from langchain_openai import OpenAIEmbeddings, ChatOpenAI
 from langchain_core.prompts import ChatPromptTemplate
+from uuid import uuid4
 
 load_dotenv()
 
@@ -43,6 +44,17 @@ def crear_base_vectorial(chunks):
 
     return db
 
+def crear_base_vectorial_temporal(chunks):
+
+    embeddings = OpenAIEmbeddings()
+
+    db = Chroma.from_documents(
+        chunks,
+        embeddings,
+        collection_name=f"realrag_{uuid4().hex}"
+    )
+
+    return db
 
 def cargar_base_vectorial():
 
@@ -137,7 +149,8 @@ def main():
             raise RuntimeError("La base no contiene documentos")
 
     else:
-        paginas = cargar_documento("2-reglas_juego.pdf")
+        ruta_pdf = input("Introduce la ruta o el nombre del PDF: ")
+        paginas = cargar_documento(ruta_pdf)
         chunks = crear_chunks(paginas)
         db = crear_base_vectorial(chunks)
 
