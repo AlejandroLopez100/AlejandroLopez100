@@ -1,8 +1,0 @@
-# Para el notebook principal
-google-genai
-
-# Solo para prueba_previa.ipynb
-openai
-langchain-openai
-librosa
-numpy
